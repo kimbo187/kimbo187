@@ -1,0 +1,71 @@
+# Hi, I'm Kamal Tikabo 👋
+
+I am a Computer Science and Artificial Intelligence graduate based in Stockholm, currently building a portfolio in **Data Engineering, Machine Learning, Data Science and AI**.
+
+My GitHub focuses on practical projects in modern data workflows, PySpark/Databricks-style pipelines, machine learning, explainable AI, optimization and business automation.
+
+---
+
+## 🚀 Featured Projects
+
+### Data Engineering & Automation
+
+- [Databricks PySpark Lakehouse Pipeline](https://github.com/kimbo187/databricks-pyspark-lakehouse-pipeline)  
+  A Databricks-style PySpark project using Bronze, Silver and Gold layers, data quality checks, SQL analytics and synthetic e-commerce data.
+
+- [Sales Report Automation Demo](https://github.com/kimbo187/sales-report-automation-demo)  
+  An anonymized business reporting automation demo using Python, Excel, KPI calculations and synthetic sales data.
+
+### Machine Learning & AI
+
+- [XAI on ROCKET](https://github.com/kimbo187/XAI_on_ROCKET)  
+  Master's thesis project on explainable AI for ROCKET-based time-series classification.
+
+- [Machine Learning Portfolio Projects](https://github.com/kimbo187/machine-learning-portfolio-projects)  
+  Selected ML projects covering NumPy, neural networks and time-series classification.
+
+- [Ensemble Learning, Regularization and Model Selection](https://github.com/kimbo187/ensemble-learning-regularization-model-selection)  
+  Random Forest, AdaBoost, Lasso regularization and nested cross-validation.
+
+- [Kernel Methods and Dimensionality Reduction](https://github.com/kimbo187/kernel-methods-and-dimensionality-reduction)  
+  RBF networks, SVM, SVD, eigenfaces and dimensionality reduction.
+
+- [Optimization, Linear Classifiers and SVM](https://github.com/kimbo187/optimization-linear-classifiers-svm)  
+  Least squares, gradient descent, perceptron learning and support vector machines.
+
+- [ML Foundations: Preprocessing, Clustering and Classification](https://github.com/kimbo187/ml-foundations-preprocessing-clustering-classification)  
+  Data preprocessing, PCA, MDS, clustering, classification and evaluation metrics.
+
+---
+
+## 🧠 Technical Skills
+
+**Programming:** Python, SQL, Java, C, C++, HTML, CSS  
+**Data Engineering:** PySpark, Databricks-style pipelines, ETL/ELT, data quality checks, lakehouse architecture  
+**Machine Learning:** scikit-learn, TensorFlow, supervised learning, unsupervised learning, model selection, evaluation  
+**Data Analysis:** pandas, NumPy, Matplotlib, Excel automation, KPI reporting  
+**Tools:** Git, GitHub, Docker, Jupyter Notebook, Django  
+**Areas of Interest:** Data Engineering, Machine Learning Engineering, Data Science, AI, Analytics Engineering
+
+---
+
+## 📌 What I Am Building Toward
+
+I am actively developing my portfolio around the skills employers look for today:
+
+- scalable data pipelines
+- PySpark and Databricks-style workflows
+- SQL-based analytics
+- machine learning model development
+- explainable AI
+- business reporting automation
+- clean and reproducible project structure
+
+My goal is to work in roles where I can combine my background in **Computer Science, AI and Data Science** with practical data engineering and machine learning solutions.
+
+---
+
+## 📫 Connect
+
+- GitHub: [github.com/kimbo187](https://github.com/kimbo187)
+- LinkedIn: [linkedin.com/in/kamal-tikabo-2a9150182](https://www.linkedin.com/in/kamal-tikabo-2a9150182)
