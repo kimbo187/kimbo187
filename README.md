@@ -21,8 +21,8 @@ My GitHub focuses on practical projects in modern data workflows, PySpark/Databr
 - [Swedish Power Pipeline](https://github.com/kimbo187/swedish-power-pipeline) ([live report](https://kimbo187.github.io/swedish-power-pipeline/))  
   A daily pipeline in Python, dbt and DuckDB on open data about Swedish electricity prices and nuclear output. Includes data tests, a next-day price forecast and CI/CD with GitHub Actions.
 
-- [Sales Report Automation Demo](https://github.com/kimbo187/sales-report-automation-demo)  
-  An anonymized business reporting automation demo using Python, Excel, KPI calculations and synthetic sales data.
+- [Sales Report Automation](https://github.com/kimbo187/sales-report-automation-demo)  
+  One command turns a raw Excel export into a formatted KPI report with a dashboard, results per seller and a list of rows that need fixing. Built with Python, pandas and openpyxl, tested with GitHub Actions. Uses synthetic data.
 
 ### Machine Learning & AI
 
