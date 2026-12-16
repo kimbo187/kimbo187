@@ -16,7 +16,7 @@ My GitHub focuses on practical projects in modern data workflows, PySpark/Databr
 ### Data Engineering & Automation
 
 - [Databricks PySpark Lakehouse Pipeline](https://github.com/kimbo187/databricks-pyspark-lakehouse-pipeline)  
-  A Databricks-style PySpark project using Bronze, Silver and Gold layers, data quality checks, SQL analytics and synthetic e-commerce data.
+  A PySpark pipeline on Databricks with Delta Lake and Unity Catalog, using Bronze, Silver and Gold layers. Incremental loads with MERGE, data quality checks, a daily scheduled job and CI/CD with GitHub Actions. Runs on synthetic e-commerce data.
 
 - [Swedish Power Pipeline](https://github.com/kimbo187/swedish-power-pipeline) ([live report](https://kimbo187.github.io/swedish-power-pipeline/))  
   A daily pipeline in Python, dbt and DuckDB on open data about Swedish electricity prices and nuclear output. Includes data tests, a next-day price forecast and CI/CD with GitHub Actions.
