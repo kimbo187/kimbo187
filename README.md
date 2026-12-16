@@ -18,6 +18,9 @@ My GitHub focuses on practical projects in modern data workflows, PySpark/Databr
 - [Databricks PySpark Lakehouse Pipeline](https://github.com/kimbo187/databricks-pyspark-lakehouse-pipeline)  
   A Databricks-style PySpark project using Bronze, Silver and Gold layers, data quality checks, SQL analytics and synthetic e-commerce data.
 
+- [Swedish Power Pipeline](https://github.com/kimbo187/swedish-power-pipeline) ([live report](https://kimbo187.github.io/swedish-power-pipeline/))  
+  A daily pipeline in Python, dbt and DuckDB on open data about Swedish electricity prices and nuclear output. Includes data tests, a next-day price forecast and CI/CD with GitHub Actions.
+
 - [Sales Report Automation Demo](https://github.com/kimbo187/sales-report-automation-demo)  
   An anonymized business reporting automation demo using Python, Excel, KPI calculations and synthetic sales data.
 
