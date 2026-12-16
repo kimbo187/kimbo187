@@ -8,6 +8,11 @@ My GitHub focuses on practical projects in modern data workflows, PySpark/Databr
 
 ## 🚀 Featured Projects
 
+### AI Agents
+
+- [DataMind AI](https://github.com/kimbo187/datamind-ai-showcase)  
+  A multi-agent platform that turns Excel and CSV files into cleaned data, KPIs, patterns, forecasts and a report. Built with FastAPI, Celery, PostgreSQL and a local LLM. Architecture and agent design are public; the source code is private.
+
 ### Data Engineering & Automation
 
 - [Databricks PySpark Lakehouse Pipeline](https://github.com/kimbo187/databricks-pyspark-lakehouse-pipeline)  
