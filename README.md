@@ -15,6 +15,9 @@ My GitHub focuses on practical projects in modern data workflows, PySpark/Databr
 
 ### Data Engineering & Automation
 
+- [Customer Data Hub](https://github.com/kimbo187/customer-data-hub)  
+  A data platform that receives files from three systems, checks them against data contracts and finds the same customer across sources. 99.8% precision on synthetic test data, with about ten times fewer wrong matches than exact matching. Built with Python, PostgreSQL, dbt, Airflow and Docker.
+
 - [Databricks PySpark Lakehouse Pipeline](https://github.com/kimbo187/databricks-pyspark-lakehouse-pipeline)  
   A PySpark pipeline on Databricks with Delta Lake and Unity Catalog, using Bronze, Silver and Gold layers. Incremental loads with MERGE, data quality checks, a daily scheduled job and CI/CD with GitHub Actions. Runs on synthetic e-commerce data.
 
